@@ -1,0 +1,6 @@
+{
+  "name": "SELEX_HAND_NOTE",
+  "description": "Offline-ready Android WebView wrapper for SELEX_HAND_NOTE with persistent storage, optional AdMob (banner, interstitial, rewarded), and edge-to-edge layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
